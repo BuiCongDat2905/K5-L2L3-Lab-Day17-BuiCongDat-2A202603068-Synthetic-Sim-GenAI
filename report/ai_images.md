@@ -1,6 +1,6 @@
 # Ảnh sinh bằng AI
 
-- Model / công cụ: Google Colab, Stable Diffusion 1.5, Diffusers, GPU RTX 3070.
+- Model / công cụ: Google Colab theo ghi chú dự án.
 - Prompt (ghi các prompt đã dùng):
 ```python
 prompts = {
